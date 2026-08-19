@@ -461,6 +461,11 @@ return {
           meta = { context_window = 1048576 },
           opts = { can_form_structured_outputs = true, can_reason = true, has_vision = true },
         },
+        ["gemini-3.7-flash"] = {
+          formatted_name = "Gemini 3.7 Flash",
+          meta = { context_window = 1048576 },
+          opts = { can_form_structured_outputs = true, can_reason = true, has_vision = true },
+        },
         ["gemini-3.5-flash"] = {
           formatted_name = "Gemini 3.5 Flash",
           meta = { context_window = 1048576 },
